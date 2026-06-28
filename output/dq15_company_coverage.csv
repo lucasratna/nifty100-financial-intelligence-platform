@@ -1,0 +1,12 @@
+Table,Total Companies,Companies Present,Missing Companies,Status
+profitandloss,92,100,0,PASS
+balancesheet,92,98,1,FAIL
+cashflow,92,100,1,FAIL
+analysis,92,5,88,FAIL
+financial_ratios,92,92,2,FAIL
+market_cap,92,92,0,PASS
+documents,92,99,1,FAIL
+prosandcons,92,5,88,FAIL
+stock_prices,92,92,0,PASS
+peer_groups,92,56,36,FAIL
+sectors,92,92,0,PASS

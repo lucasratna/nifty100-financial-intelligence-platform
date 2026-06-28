@@ -1,0 +1,26 @@
+Table,Company,Excel Rows,Database Rows,Status
+profitandloss,ABB,13,13,PASS
+profitandloss,TCS,13,13,PASS
+profitandloss,HDFCBANK,13,13,PASS
+profitandloss,RELIANCE,13,13,PASS
+profitandloss,INFY,13,13,PASS
+balancesheet,ABB,13,13,PASS
+balancesheet,TCS,13,13,PASS
+balancesheet,HDFCBANK,12,12,PASS
+balancesheet,RELIANCE,13,13,PASS
+balancesheet,INFY,13,13,PASS
+cashflow,ABB,23,23,PASS
+cashflow,TCS,24,24,PASS
+cashflow,HDFCBANK,12,12,PASS
+cashflow,RELIANCE,12,12,PASS
+cashflow,INFY,12,12,PASS
+financial_ratios,ABB,23,23,PASS
+financial_ratios,TCS,12,12,PASS
+financial_ratios,HDFCBANK,12,12,PASS
+financial_ratios,RELIANCE,12,12,PASS
+financial_ratios,INFY,12,12,PASS
+stock_prices,ABB,60,60,PASS
+stock_prices,TCS,60,60,PASS
+stock_prices,HDFCBANK,60,60,PASS
+stock_prices,RELIANCE,60,60,PASS
+stock_prices,INFY,60,60,PASS

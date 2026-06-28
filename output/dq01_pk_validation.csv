@@ -1,0 +1,13 @@
+Rule,Table,Duplicate IDs,Status
+DQ-01,companies,0,PASS
+DQ-01,analysis,0,PASS
+DQ-01,balancesheet,0,PASS
+DQ-01,cashflow,0,PASS
+DQ-01,documents,0,PASS
+DQ-01,financial_ratios,0,PASS
+DQ-01,market_cap,0,PASS
+DQ-01,peer_groups,0,PASS
+DQ-01,profitandloss,0,PASS
+DQ-01,prosandcons,0,PASS
+DQ-01,sectors,0,PASS
+DQ-01,stock_prices,0,PASS

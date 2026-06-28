@@ -1,0 +1,6 @@
+Rule,Table,"Duplicate (company_id, year)",Status
+DQ-02,profitandloss,26,FAIL
+DQ-02,balancesheet,138,FAIL
+DQ-02,cashflow,46,FAIL
+DQ-02,financial_ratios,202,FAIL
+DQ-02,market_cap,0,PASS

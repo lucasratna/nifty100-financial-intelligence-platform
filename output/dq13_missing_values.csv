@@ -1,0 +1,16 @@
+Table,Column,Missing,Status
+companies,company_name,0,PASS
+profitandloss,company_id,0,PASS
+profitandloss,year,0,PASS
+profitandloss,sales,0,PASS
+profitandloss,net_profit,0,PASS
+balancesheet,company_id,0,PASS
+balancesheet,year,0,PASS
+balancesheet,total_assets,0,PASS
+balancesheet,total_liabilities,0,PASS
+cashflow,company_id,0,PASS
+cashflow,year,0,PASS
+cashflow,net_cash_flow,2,FAIL
+stock_prices,company_id,0,PASS
+stock_prices,date,0,PASS
+stock_prices,close_price,0,PASS

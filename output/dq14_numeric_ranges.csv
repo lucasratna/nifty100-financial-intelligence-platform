@@ -1,0 +1,6 @@
+Rule,Table,Column,Failed Rows,Status
+DQ-14,profitandloss,sales,0,PASS
+DQ-14,balancesheet,total_assets,0,PASS
+DQ-14,balancesheet,total_liabilities,0,PASS
+DQ-14,stock_prices,close_price,0,PASS
+DQ-14,stock_prices,volume,0,PASS
