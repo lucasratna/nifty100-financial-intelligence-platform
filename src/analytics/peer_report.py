@@ -2,9 +2,12 @@ import sqlite3
 from pathlib import Path
 
 import pandas as pd
+
 from openpyxl import Workbook
 from openpyxl.styles import PatternFill, Font
 from openpyxl.utils import get_column_letter
+
+from src.screener.scoring import calculate_quality_score
 
 DB = "nifty100.db"
 
@@ -100,16 +103,27 @@ financials = financials.merge(
 # ----------------------------------------------------
 
 METRICS = [
+
+    "composite_quality_score",
+
     "return_on_equity_pct",
     "return_on_capital_employed_pct",
     "net_profit_margin_pct",
+
     "debt_to_equity",
+
     "interest_coverage",
+
     "asset_turnover",
+
     "free_cash_flow",
+
     "revenue_cagr_5yr",
+
     "pat_cagr_5yr",
+
     "eps_cagr_5yr",
+
 ]
 
 # ----------------------------------------------------
@@ -204,7 +218,7 @@ for group in peer_group_names:
         cell.fill = HEADER
         cell.font = HEADER_FONT
 
-    # ----------------------------------------
+      # ----------------------------------------
     # Companies in this peer group
     # ----------------------------------------
 
@@ -212,8 +226,37 @@ for group in peer_group_names:
         financials["peer_group_name"] == group
     ].copy()
 
+    # ----------------------------------------
+    # Calculate Composite Quality Score
+    # ----------------------------------------
+
+    group_df = calculate_quality_score(group_df)
+
+    # ----------------------------------------
+    # Sort by Composite Score
+    # ----------------------------------------
+
     group_df = group_df.sort_values(
-        "company_id"
+        "composite_quality_score",
+        ascending=False,
+        na_position="last",
+    )
+
+    # ----------------------------------------
+    # Keep Benchmark Company on Top
+    # ----------------------------------------
+
+    benchmark = group_df[
+        group_df["is_benchmark"] == 1
+    ]
+
+    others = group_df[
+        group_df["is_benchmark"] != 1
+    ]
+
+    group_df = pd.concat(
+        [benchmark, others],
+        ignore_index=True,
     )
 
     row_num = 2
@@ -229,19 +272,6 @@ for group in peer_group_names:
             if company["is_benchmark"] == 1
             else ""
         )
-
-        # -------------------------
-        # Metrics
-        # -------------------------
-
-        for i, metric in enumerate(METRICS):
-
-            value = company.get(metric)
-
-            ws.cell(
-                row=row_num,
-                column=4 + i,
-            ).value = value
 
         # -------------------------
         # Percentiles

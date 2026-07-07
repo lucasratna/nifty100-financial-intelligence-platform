@@ -1,30 +1,40 @@
 quality_compounder:
+
   roe_min: 15
-  debt_to_equity_max: 1
-  revenue_cagr_5yr_min: 10
-  pat_cagr_5yr_min: 10
+  debt_to_equity_max: 1.5
+  revenue_cagr_5yr_min: 8
   free_cash_flow_min: 0
+
 
 value_pick:
-  pe_max: 20
-  pb_max: 3
-  debt_to_equity_max: 2
-  dividend_yield_min: 1
+
+  debt_to_equity_max: 1.0
+  pe_max: 18
+  pb_max: 2.5
+
 
 growth_accelerator:
-  revenue_cagr_5yr_min: 15
-  pat_cagr_5yr_min: 20
+
+  pat_cagr_5yr_min: 15
+  revenue_cagr_5yr_min: 12
   debt_to_equity_max: 2
 
+
 dividend_champion:
-  dividend_yield_min: 2
-  dividend_payout_max: 80
-  free_cash_flow_min: 0
+
+  dividend_yield_min: 3
+  dividend_payout_max: 70
+  free_cash_flow_min: 500
+
 
 debt_free_bluechip:
-  debt_to_equity_max: 0
+
+  debt_to_equity_max: 0.30
   roe_min: 12
   sales_min: 5000
 
+
 turnaround_watch:
-  revenue_cagr_3yr_min: 10
+
+  revenue_cagr_3yr_min: 12
+  free_cash_flow_min: 1000
