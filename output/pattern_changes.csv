@@ -1,0 +1,41 @@
+company_id,previous_pattern,current_pattern
+ADANIENSOL,Growth,Balanced
+ADANIENT,Balanced,Growth
+ADANIGREEN,Balanced,Growth
+AGTL,Growth,Balanced
+AXISBANK,Growth,Distress
+BAJAJ-AUTO,Asset Light,Balanced
+BANKBARODA,Conservative,Distress
+BEL,Asset Light,Balanced
+BRITANNIA,Balanced,Asset Light
+CANBK,Distress,Balanced
+DLF,Balanced,Growth
+GAIL,Growth,Balanced
+GODREJCP,Balanced,Growth
+HAVELLS,Asset Light,Balanced
+HDFCBANK,Growth,Asset Light
+HDFCLIFE,Growth,Balanced
+ICICIBANK,Distress,Growth
+ICICIPRULI,Balanced,Conservative
+INDUSINDBK,Distress,Conservative
+IRFC,Distress,Balanced
+ITC,Balanced,Asset Light
+JINDALSTEL,Balanced,Growth
+JIOFIN,Balanced,Conservative
+KOTAKBANK,Distress,Growth
+LODHA,Asset Light,Growth
+LT,Balanced,Asset Light
+MOTHERSON,Balanced,Growth
+PNB,Growth,Distress
+RELIANCE,Growth,Balanced
+SBIN,Distress,Balanced
+SUNPHARMA,Growth,Balanced
+TATACONSUM,Balanced,Growth
+TATAPOWER,Growth,Balanced
+TITAN,Growth,Balanced
+TORNTPHARM,Growth,Balanced
+UNITDSPR,Balanced,Asset Light
+VBL,Balanced,Growth
+WIPRO,Balanced,Asset Light
+ZOMATO,Conservative,Balanced
+ZYDUSLIFE,Asset Light,Balanced

@@ -1,0 +1,185 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ADANIENSOL,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+ADANIPOWER,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ASIANPAINT,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ATGL,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+AXISBANK,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+BAJAJ-AUTO,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BAJFINANCE,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BANKBARODA,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+BEL,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BHEL,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+BPCL,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+BRITANNIA,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+CANBK,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+CHOLAFIN,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+COALINDIA,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+DLF,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+DRREDDY,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+EICHERMOT,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+GRASIM,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+HAL,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+HCLTECH,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+HDFCBANK,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+HDFCLIFE,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+HEROMOTOCO,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+HINDUNILVR,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ICICIBANK,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+ICICIPRULI,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+INDUSINDBK,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+INFY,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+IOC,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+IRCTC,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+IRFC,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+ITC,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+JIOFIN,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+JSWENERGY,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+KOTAKBANK,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+LICI,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+LTIM,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+NAUKRI,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+NESTLEIND,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+NHPC,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+PFC,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+PIDILITIND,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+PNB,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+RECLTD,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+RELIANCE,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+SBIN,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+TATAMOTORS,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TATASTEEL,CON,CON10,ROCE below 10% indicates inefficient capital allocation.,90
+TITAN,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TORNTPHARM,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+TRENT,PRO,PRO01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,95
+ABB,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ADANIENSOL,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+ADANIENT,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+ADANIENT,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ADANIGREEN,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+ADANIGREEN,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ADANIPORTS,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+ADANIPORTS,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ADANIPOWER,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+AMBUJACEM,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+AMBUJACEM,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+APOLLOHOSP,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+APOLLOHOSP,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ASIANPAINT,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ATGL,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+AXISBANK,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+BAJAJ-AUTO,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+BAJAJFINSV,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+BAJAJFINSV,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+BAJAJHLDNG,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+BAJAJHLDNG,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+BAJFINANCE,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+BANKBARODA,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+BEL,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+BHARTIARTL,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+BHARTIARTL,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+BHEL,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+BOSCHLTD,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+BOSCHLTD,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+BPCL,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+BRITANNIA,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+CANBK,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+CHOLAFIN,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+CIPLA,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+CIPLA,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+COALINDIA,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+DABUR,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+DABUR,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+DIVISLAB,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+DIVISLAB,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+DLF,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+DMART,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+DMART,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+DRREDDY,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+EICHERMOT,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+GAIL,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+GAIL,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+GODREJCP,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+GODREJCP,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+GRASIM,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+HAL,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+HAVELLS,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+HAVELLS,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+HCLTECH,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+HDFCBANK,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+HDFCLIFE,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+HEROMOTOCO,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+HINDALCO,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+HINDALCO,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+HINDUNILVR,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ICICIBANK,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+ICICIGI,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+ICICIGI,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ICICIPRULI,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+INDIGO,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+INDIGO,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+INDUSINDBK,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+INFY,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+IOC,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+IRCTC,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+IRFC,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+ITC,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+JINDALSTEL,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+JINDALSTEL,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+JIOFIN,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+JSWENERGY,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+JSWSTEEL,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+JSWSTEEL,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+KOTAKBANK,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+LICI,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+LODHA,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+LODHA,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+LT,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+LT,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+LTIM,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+M&M,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+M&M,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+MARUTI,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+MARUTI,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+MOTHERSON,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+MOTHERSON,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+NAUKRI,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+NESTLEIND,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+NHPC,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+NTPC,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+NTPC,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+ONGC,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+ONGC,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+PFC,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+PIDILITIND,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+PNB,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+POWERGRID,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+POWERGRID,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+RECLTD,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+RELIANCE,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+SBILIFE,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+SBILIFE,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+SBIN,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+SHREECEM,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+SHREECEM,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+SHRIRAMFIN,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+SHRIRAMFIN,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+SIEMENS,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+SIEMENS,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+SUNPHARMA,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+SUNPHARMA,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TATACONSUM,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+TATACONSUM,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TATAMOTORS,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TATAPOWER,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+TATAPOWER,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TATASTEEL,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+TCS,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+TCS,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TECHM,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+TECHM,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TITAN,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TORNTPHARM,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TRENT,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65
+TVSMOTOR,PRO,PRO12,Growing assets with declining debt reflects self-sustaining growth.,65
+TVSMOTOR,CON,CON12,Revenue growth below inflation indicates weak long-term momentum.,65

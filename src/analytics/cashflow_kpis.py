@@ -1,81 +1,195 @@
-# ==========================================
-# Day 11 - Cash Flow KPIs
-# ==========================================
+from pathlib import Path
+import sqlite3
+import pandas as pd
 
-def free_cash_flow(operating_activity, investing_activity):
+# -------------------------------------------------------
+# Paths
+# -------------------------------------------------------
+
+BASE_DIR = Path(__file__).resolve().parents[2]
+
+DB = BASE_DIR / "nifty100.db"
+
+OUTPUT = BASE_DIR / "output"
+
+OUTPUT.mkdir(exist_ok=True)
+
+# -------------------------------------------------------
+# Connect Database
+# -------------------------------------------------------
+
+conn = sqlite3.connect(DB)
+
+print("Connected to database.")
+
+# -------------------------------------------------------
+# Load Cashflow
+# -------------------------------------------------------
+
+cashflow = pd.read_sql(
     """
-    FCF = Operating Cash Flow + Investing Cash Flow
+    SELECT *
+    FROM cashflow
+    ORDER BY company_id, year
+    """,
+    conn,
+)
+
+# -------------------------------------------------------
+# Load Companies
+# -------------------------------------------------------
+
+companies = pd.read_sql(
     """
-    return operating_activity + investing_activity
+    SELECT
+        c.id,
+        c.company_name,
+        MAX(s.broad_sector) AS broad_sector
+    FROM companies c
+    LEFT JOIN sectors s
+        ON c.id = s.company_id
+    GROUP BY c.id, c.company_name
+    """,
+    conn,
+)
 
+print(f"Cash Flow Rows : {len(cashflow)}")
+print(f"Companies : {len(companies)}")
 
-def cfo_quality_score(cfo, pat):
+print("\n==============================")
+print("Cashflow Columns")
+print("==============================")
+
+print(cashflow.columns.tolist())
+
+print("\nFirst 5 Records")
+
+print(cashflow.head())
+
+# -------------------------------------------------------
+# Load Financial Ratios
+# -------------------------------------------------------
+
+ratios = pd.read_sql(
     """
-    CFO / PAT
+    SELECT
+        company_id,
+        year,
+        debt_to_equity,
+        return_on_equity_pct,
+        return_on_capital_employed_pct
+    FROM financial_ratios_final
+    """,
+    conn,
+)
+
+# -------------------------------------------------------
+# Load Profit & Loss
+# -------------------------------------------------------
+
+pl = pd.read_sql(
     """
+    SELECT
+        company_id,
+        year,
+        sales,
+        net_profit
+    FROM profitandloss
+    """,
+    conn,
+)
 
-    if pat == 0:
-        return None
+# -------------------------------------------------------
+# Merge Data
+# -------------------------------------------------------
 
-    ratio = cfo / pat
+df = (
+    cashflow
+    .merge(pl, on=["company_id", "year"], how="left")
+    .merge(ratios, on=["company_id", "year"], how="left")
+)
 
-    if ratio > 1:
-        return "High Quality"
+print("\nMerged Data")
 
-    elif ratio >= 0.5:
-        return "Moderate"
+print(df.head())
 
-    return "Accrual Risk"
+# -------------------------------------------------------
+# KPI Calculations
+# -------------------------------------------------------
 
+df["cfo_quality"] = (
+    df["operating_activity"] /
+    df["net_profit"].replace(0, pd.NA)
+)
 
-def capex_intensity(investing_activity, sales):
+df["capex_intensity"] = (
+    abs(df["investing_activity"]) /
+    df["sales"].replace(0, pd.NA)
+) * 100
 
-    if sales == 0:
-        return None
+df["distress_flag"] = (
+    (df["operating_activity"] < 0)
+    &
+    (df["financing_activity"] > 0)
+)
 
-    value = abs(investing_activity) / sales * 100
+df["deleveraging_flag"] = (
+    df["financing_activity"] < 0
+)
 
-    return round(value, 2)
+# -------------------------------------------------------
+# Company Summary
+# -------------------------------------------------------
 
+summary = (
+    df.groupby("company_id")
+      .agg(
+          cfo_quality_score=("cfo_quality", "mean"),
+          capex_intensity_pct=("capex_intensity", "mean"),
+          distress_flag=("distress_flag", "max"),
+          deleveraging_flag=("deleveraging_flag", "max"),
+      )
+      .reset_index()
+)
 
-def capex_label(capex):
+summary = summary.merge(
+    companies,
+    left_on="company_id",
+    right_on="id",
+    how="left",
+)
 
-    if capex is None:
-        return None
+summary.drop(columns="id", inplace=True)
 
-    if capex < 3:
-        return "Asset Light"
+print("\nSummary")
 
-    elif capex <= 8:
-        return "Moderate"
+print(summary.head())
 
-    return "Capital Intensive"
+# -------------------------------------------------------
+# Save Output
+# -------------------------------------------------------
 
+summary.to_excel(
+    OUTPUT / "cashflow_intelligence.xlsx",
+    index=False,
+)
 
-def fcf_conversion_rate(fcf, operating_profit):
+alerts = summary[
+    summary["distress_flag"] == True
+]
 
-    if operating_profit == 0:
-        return None
+alerts.to_csv(
+    OUTPUT / "distress_alerts.csv",
+    index=False,
+)
 
-    return round((fcf / operating_profit) * 100, 2)
+print("\n============================")
+print("Day 31 Completed")
+print("============================")
 
+print("Companies :", len(summary))
+print("Distress Alerts :", len(alerts))
 
-def capital_allocation_pattern(cfo, cfi, cff):
+conn.close()
 
-    cfo_sign = "+" if cfo >= 0 else "-"
-    cfi_sign = "+" if cfi >= 0 else "-"
-    cff_sign = "+" if cff >= 0 else "-"
-
-    pattern = (cfo_sign, cfi_sign, cff_sign)
-
-    mapping = {
-        ("+", "-", "-"): "Reinvestor",
-        ("+", "+", "-"): "Liquidating Assets",
-        ("-", "+", "+"): "Distress Signal",
-        ("-", "-", "+"): "Growth Funded by Debt",
-        ("+", "+", "+"): "Cash Accumulator",
-        ("-", "-", "-"): "Pre-Revenue",
-        ("+", "-", "+"): "Mixed",
-    }
-
-    return mapping.get(pattern, "Unknown")
+print("\nDatabase connection closed.")
