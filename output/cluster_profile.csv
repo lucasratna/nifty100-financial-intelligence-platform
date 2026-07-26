@@ -1,0 +1,8 @@
+,return_on_equity_pct,return_on_equity_pct,return_on_capital_employed_pct,return_on_capital_employed_pct,debt_to_equity,debt_to_equity,revenue_cagr_5yr,revenue_cagr_5yr,pat_cagr_5yr,pat_cagr_5yr,operating_profit_margin_pct,operating_profit_margin_pct,interest_coverage,interest_coverage,asset_turnover,asset_turnover,free_cash_flow,free_cash_flow,fcf_conversion,fcf_conversion
+,mean,median,mean,median,mean,median,mean,median,mean,median,mean,median,mean,median,mean,median,mean,median,mean,median
+cluster_name,,,,,,,,,,,,,,,,,,,,
+Defensive Dividend Payers,79.24,15.45,558.71,97.67,0.7,0.07,13.54,13.04,21.01,12.96,80.81,84.91,318.84,33.18,4.48,0.34,8099.29,7508.0,23.71,14.4
+Distressed / Turnaround,4280.32,4280.32,3502.4,3502.4,0.56,0.56,9.73,9.73,21.31,21.31,28.51,28.51,373.82,373.82,96.7,96.7,274.5,274.5,-3.22,-3.22
+Emerging Growth,7.19,7.19,6.8,6.8,0.83,0.83,15.51,15.51,10.43,10.43,50.76,50.76,100.93,100.93,0.22,0.22,2166.0,2166.0,41.1,41.1
+High-Quality Compounders,22.81,17.7,25.87,20.23,0.58,0.22,11.37,10.51,16.59,13.49,20.05,19.33,57.52,16.84,1.03,0.82,5500.71,1026.0,5.6,28.46
+Value Cyclicals,17.47,16.27,5.32,4.32,7.48,6.84,19.24,18.37,35.13,23.75,51.14,38.02,194.88,1.65,0.1,0.09,-26696.93,-16012.0,-169.71,-111.71

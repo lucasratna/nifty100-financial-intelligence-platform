@@ -1,0 +1,10 @@
+company_id,company_name,sector,metric,value,z_score
+ADANIGREEN,Adani Green Energy Ltd,Energy,debt_to_equity,6.6,3.14
+PNB,Punjab National Bank,Financials,return_on_equity_pct,61.32,3.25
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,return_on_capital_employed_pct,754.9,3.31
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,interest_coverage,3764.5,3.5
+PNB,Punjab National Bank,Financials,asset_turnover,1.51,4.23
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,return_on_equity_pct,892.57,3.47
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,return_on_capital_employed_pct,5640.88,3.47
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,asset_turnover,56.39,3.47
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,free_cash_flow,45133.0,3.23

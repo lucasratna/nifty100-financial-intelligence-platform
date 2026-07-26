@@ -1,0 +1,109 @@
+company_id,company_name,broad_sector,cluster_id,cluster_name,distance_from_centroid
+ABB,Abbott India Ltd,Industrials,0,High-Quality Compounders,0.3591
+ADANIENSOL,Adani Energy Solutions Ltd,Energy,0,High-Quality Compounders,1.3686
+ADANIENT,Adani Enterprises Ltd,Industrials,0,High-Quality Compounders,1.207
+ADANIGREEN,Adani Green Energy Ltd,Energy,2,Value Cyclicals,2.4216
+ADANIPORTS,"Adani Ports & Special Economic Zone Ltd
+",Industrials,1,Defensive Dividend Payers,0.9288
+ADANIPOWER,Adani Power Ltd,Energy,0,High-Quality Compounders,0.96
+AMBUJACEM,Ambuja Cements Ltd,Materials,0,High-Quality Compounders,0.9003
+APOLLOHOSP,"Apollo Hospitals
+Chain of Indian private hospitals",Healthcare,0,High-Quality Compounders,0.6004
+ASIANPAINT,"Asian Paints
+Indian Multi-National Paint and Coating Manufacturing Company",Materials,0,High-Quality Compounders,0.2985
+ATGL,Adani Total Gas Ltd,Energy,0,High-Quality Compounders,1.3397
+AXISBANK,Axis Bank Ltd,Financials,2,Value Cyclicals,1.2349
+BAJAJ-AUTO,Bajaj Auto Ltd,Consumer Discretionary,0,High-Quality Compounders,0.4959
+BAJAJFINSV,Bajaj Finserv Ltd,Financials,2,Value Cyclicals,1.1176
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,1,Defensive Dividend Payers,2.5269
+BAJFINANCE,Bajaj Finance Ltd,Financials,2,Value Cyclicals,1.7281
+BANKBARODA,Bank of Baroda,Financials,2,Value Cyclicals,2.1636
+BEL,Bharat Electronics Ltd,Industrials,4,Distressed / Turnaround,0.7571
+BHARTIARTL,Bharti Airtel Ltd,Communication Services,1,Defensive Dividend Payers,1.4188
+BHEL,"Bharat Heavy Electricals Limited
+",Industrials,0,High-Quality Compounders,2.3219
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,0,High-Quality Compounders,0.7356
+BPCL,Bharat Petroleum Corporation Ltd,Energy,0,High-Quality Compounders,0.564
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,0,High-Quality Compounders,0.3843
+CANBK,Canara Bank,Financials,2,Value Cyclicals,2.827
+CHOLAFIN,Cholamandalam Investment & Finance Company Ltd,Financials,2,Value Cyclicals,1.1126
+CIPLA,"Cipla Ltd
+",Healthcare,1,Defensive Dividend Payers,0.6446
+COALINDIA,Coal India Ltd,Materials,1,Defensive Dividend Payers,1.0277
+DABUR,Dabur India Ltd,Consumer Staples,0,High-Quality Compounders,0.5203
+DIVISLAB,Divis Laboratories Ltd,Healthcare,0,High-Quality Compounders,0.4394
+DLF,DLF Ltd,Real Estate,0,High-Quality Compounders,2.3092
+DMART,Avenue Supermarts Ltd,Consumer Discretionary,0,High-Quality Compounders,1.3439
+DRREDDY,Dr Reddys Laboratories Ltd,Healthcare,0,High-Quality Compounders,0.3895
+EICHERMOT,Eicher Motors Ltd,Consumer Discretionary,0,High-Quality Compounders,0.3081
+GAIL,GAIL (India) Ltd,Energy,0,High-Quality Compounders,0.385
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,0,High-Quality Compounders,0.6979
+GRASIM,Grasim Industries Ltd,Industrials,0,High-Quality Compounders,0.3686
+HAL,Hindustan Aeronautics Ltd,Industrials,4,Distressed / Turnaround,0.7571
+HAVELLS,Havells India Ltd,Industrials,0,High-Quality Compounders,0.4893
+HCLTECH,HCL Technologies Ltd,Information Technology,0,High-Quality Compounders,0.2736
+HDFCBANK,HDFC Bank Ltd,Financials,2,Value Cyclicals,0.6615
+HDFCLIFE,HDFC Life Insurance Company Ltd,Financials,1,Defensive Dividend Payers,1.4209
+HEROMOTOCO,"Hero MotoCorp Ltd
+",Consumer Discretionary,1,Defensive Dividend Payers,1.5926
+HINDALCO,Hindalco Industries Ltd,Materials,1,Defensive Dividend Payers,0.5574
+HINDUNILVR,"Hindustan Unilever Ltd
+",Consumer Staples,1,Defensive Dividend Payers,0.6418
+ICICIBANK,ICICI Bank Ltd,Financials,2,Value Cyclicals,1.0317
+ICICIGI,ICICI Lombard General Insurance Company Ltd,Financials,1,Defensive Dividend Payers,0.3743
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,1,Defensive Dividend Payers,0.9402
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,1,Defensive Dividend Payers,1.7017
+INDUSINDBK,IndusInd Bank Ltd,Financials,2,Value Cyclicals,0.8355
+INFY,Infosys Ltd,Information Technology,0,High-Quality Compounders,0.3475
+IOC,"Indian Oil Corporation
+",Energy,0,High-Quality Compounders,0.6103
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,0,High-Quality Compounders,1.0628
+IRFC,Indian Railway Finance Corporation Ltd,Financials,2,Value Cyclicals,2.4556
+ITC,"ITC Ltd
+",Consumer Staples,0,High-Quality Compounders,0.8075
+JINDALSTEL,Jindal Steel & Power Ltd,Materials,0,High-Quality Compounders,1.4622
+JIOFIN,Jio Financial Services Ltd,Financials,3,Emerging Growth,1.8518
+JSWENERGY,JSW Energy Ltd,Energy,0,High-Quality Compounders,1.5495
+JSWSTEEL,JSW Steel Ltd,Materials,0,High-Quality Compounders,0.6315
+KOTAKBANK,"Kotak Mahindra Bank Ltd
+",Financials,1,Defensive Dividend Payers,1.1705
+LICI,Life Insurance Corporation of India,Financials,0,High-Quality Compounders,1.2967
+LODHA,Macrotech Developers Ltd,Real Estate,0,High-Quality Compounders,2.1372
+LT,Larsen & Toubro Ltd,Industrials,0,High-Quality Compounders,0.4047
+LTIM,LTIMindtree Ltd,Information Technology,0,High-Quality Compounders,2.5997
+M&M,"Mahindra & Mahindra Ltd
+",Consumer Discretionary,0,High-Quality Compounders,0.8474
+MARUTI,Maruti Suzuki India Ltd,Consumer Discretionary,0,High-Quality Compounders,0.3631
+MOTHERSON,Samvardhana Motherson International Ltd,Consumer Discretionary,0,High-Quality Compounders,0.5207
+NAUKRI,Info Edge (India) Ltd,Communication Services,0,High-Quality Compounders,0.9431
+NESTLEIND,Nestle India Ltd,Consumer Staples,0,High-Quality Compounders,0.5094
+NHPC,"NHPC Ltd
+",Energy,0,High-Quality Compounders,1.7506
+NTPC,NTPC Ltd,Energy,0,High-Quality Compounders,0.4604
+ONGC,Oil & Natural Gas Corpn Ltd,Energy,0,High-Quality Compounders,0.6171
+PFC,Power Finance Corporation Ltd,Financials,2,Value Cyclicals,1.2976
+PIDILITIND,Pidilite Industries Ltd,Materials,0,High-Quality Compounders,0.2247
+PNB,Punjab National Bank,Financials,0,High-Quality Compounders,1.4838
+POWERGRID,Power Grid Corporation of India Ltd,Energy,1,Defensive Dividend Payers,1.1556
+RECLTD,REC Ltd,Financials,2,Value Cyclicals,2.0579
+RELIANCE,"Reliance Industries Ltd
+",Energy,0,High-Quality Compounders,0.2563
+SBILIFE,SBI Life Insurance Company Ltd,Financials,0,High-Quality Compounders,2.241
+SHREECEM,Shree Cement Ltd,Materials,0,High-Quality Compounders,0.2362
+SHRIRAMFIN,"Shriram Finance Ltd
+",Financials,2,Value Cyclicals,1.4924
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,0,High-Quality Compounders,0.3183
+TATACONSUM,Tata Consumer Products Ltd,Consumer Staples,0,High-Quality Compounders,0.6816
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,0,High-Quality Compounders,0.6115
+TATAPOWER,"Tata Power Company Ltd
+",Energy,3,Emerging Growth,1.8518
+TATASTEEL,"Tata Steel Ltd
+",Materials,0,High-Quality Compounders,0.6981
+TCS,Tata Consultancy Services Ltd,Information Technology,0,High-Quality Compounders,0.3368
+TECHM,Tech Mahindra Ltd,Information Technology,0,High-Quality Compounders,0.6241
+TITAN,"Titan Company Ltd
+",Consumer Discretionary,0,High-Quality Compounders,1.4122
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,0,High-Quality Compounders,0.7305
+TRENT,Trent Ltd,Consumer Discretionary,0,High-Quality Compounders,3.4135
+TVSMOTOR,TVS Motor Company Ltd,Consumer Discretionary,0,High-Quality Compounders,1.2423
+SIEMENS,Siemens Ltd,Industrials,0,High-Quality Compounders,0.3473
